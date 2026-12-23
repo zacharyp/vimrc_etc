@@ -62,3 +62,5 @@ brew install bash
 
 ## enable font smoothing
 defaults -currentHost write -g AppleFontSmoothing -int 2
+## disable
+defaults -currentHost delete -g AppleFontSmoothing
