@@ -58,3 +58,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ## update bash (macos comes with ancient bash version)
 brew install bash
+
+
+## from https://github.com/xzhih/one-key-hidpi to enable widescreen monitor support
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xzhih/one-key-hidpi/master/hidpi.sh)"
